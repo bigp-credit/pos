@@ -1,0 +1,7 @@
+{
+  "name": "Sabaidee POS (สบายดี โพส)",
+  "description": "ระบบจัดการร้านขายของชำ (โชห่วย) ครบวงจร - หน้าจอขายง่าย สต็อกแม่นยำ พร้อมระบบจดหนี้เพื่อนบ้าน และ PromptPay",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
